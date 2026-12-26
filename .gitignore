@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
